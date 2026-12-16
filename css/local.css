@@ -1,2 +1,21 @@
 /* Ajustes necesarios para conservar la invitación sin WordPress. */
-html,body {margin:0;max-width:100%;overflow-x:hidden} .elementor-invisible{visibility:visible!important}.elementor-section-stretched{width:100%!important;left:0!important} .elementor-section .elementor-container{max-width:100%}.elementor-widget-image-carousel .swiper{overflow:hidden;position:relative;padding-bottom:34px}.elementor-image-carousel .swiper-slide{height:auto}.swiper-slide figure{margin:0}.swiper-slide img{display:block;width:100%;height:clamp(190px,31vw,420px);object-fit:cover;cursor:zoom-in}.elementor-swiper-button{font: 42px/1 Georgia,serif!important;color:#272451!important;cursor:pointer;z-index:3;user-select:none}.swiper-pagination{position:absolute;bottom:4px!important;text-align:center}.swiper-pagination-bullet{background:#272451!important}.offline-ticket{font-style:normal;font-size:30px}.elementor-11 .elementor-element-24d3cab3{min-height:65vh}.local-note{font:14px/1.5 Georgia,serif;margin:12px 0;text-align:center;color:#54595f}.local-lightbox{position:fixed;inset:0;background:#000d;z-index:99999;display:grid;place-items:center;padding:25px}.local-lightbox img{max-width:95vw;max-height:90vh;object-fit:contain}.local-lightbox button{position:absolute;top:10px;right:15px;background:transparent;color:white;border:0;font:38px Arial;cursor:pointer}.local-lightbox[hidden]{display:none} @media(max-width:767px){.elementor-11 .elementor-element-24d3cab3{min-height:55vh}.swiper-slide img{height:350px;max-height:65vh}}
+html,body {margin:0;max-width:100%;overflow-x:clip} .elementor-invisible{visibility:visible!important}.elementor-section-stretched{width:100%!important;left:0!important} .elementor-section .elementor-container{max-width:100%}.elementor-widget-image-carousel .swiper{overflow:hidden;position:relative;padding-bottom:34px}.elementor-image-carousel .swiper-slide{height:auto}.swiper-slide figure{margin:0}.swiper-slide img{display:block;width:100%;height:clamp(190px,31vw,420px);object-fit:cover;cursor:zoom-in}.elementor-swiper-button{font: 42px/1 Georgia,serif!important;color:#272451!important;cursor:pointer;z-index:3;user-select:none}.swiper-pagination{position:absolute;bottom:4px!important;text-align:center}.swiper-pagination-bullet{background:#272451!important}.offline-ticket{font-style:normal;font-size:30px}.elementor-11 .elementor-element-24d3cab3{min-height:65vh}.local-note{font:14px/1.5 Georgia,serif;margin:12px 0;text-align:center;color:#54595f}.local-lightbox{position:fixed;inset:0;background:#000d;z-index:99999;display:grid;place-items:center;padding:25px}.local-lightbox img{max-width:95vw;max-height:90vh;object-fit:contain}.local-lightbox button{position:absolute;top:10px;right:15px;background:transparent;color:white;border:0;font:38px Arial;cursor:pointer}.local-lightbox[hidden]{display:none} @media(max-width:767px){.elementor-11 .elementor-element-24d3cab3{min-height:55vh}.swiper-slide img{height:350px;max-height:65vh}}
+/* Optimización del desplazamiento en móviles */
+@media (max-width: 767px) {
+    html, body {
+        touch-action: pan-y pinch-zoom;
+        scroll-behavior: auto;
+    }
+
+    .elementor-element-24d3cab3 {
+        touch-action: pan-y pinch-zoom;
+    }
+
+    .elementor-background-overlay {
+        pointer-events: none;
+    }
+
+    .swiper {
+        touch-action: pan-y;
+    }
+}
