@@ -1,0 +1,8 @@
+/* Entradas recuperadas de la configuración original de Elementor.
+   Los keyframes originales siguen en fadeIn, fadeInUp, slideInLeft y slideInUp. */
+.entrada-pendiente { visibility: hidden !important; }
+.entrada-activa { animation-fill-mode: both; animation-timing-function: ease; }
+@media (prefers-reduced-motion: reduce) {
+  .entrada-pendiente { visibility: visible !important; }
+  .entrada-activa { animation: none !important; }
+}

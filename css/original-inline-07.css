@@ -1,0 +1,165 @@
+
+			body {
+  overflow-x: clip;
+}
+
+/* Audio */
+a.plyr__controls__item.plyr__control, .plyr__control, .plyr__controls__item.plyr__time--current.plyr__time {
+	display: none !important; 
+}
+
+.plyr--audio {
+	border-radius:	30px;
+}
+
+div.plyr__controls__item.plyr__progress__container, div.plyr__controls__item.plyr__time--duration.plyr__time, div.plyr__controls__item.plyr__volume {
+	display: none !important;
+}
+
+button.plyr__controls__item.plyr__control {
+	margin: auto !important;
+	display: block !important;
+	background-color: transparent;
+	border-color: transparent;
+	color: GRAY;
+}
+
+div.plyr__controls {
+	background-color: transparent !important;
+}
+
+/*
+Formulario CF7 a 2 columnas responsive
+*/
+#responsive-form{
+	max-width:700px /*-- change this to get your desired form width --*/;
+	margin:0 auto;
+        width:100%;
+}
+.form-row{
+	width: 100%;
+}
+.column-half, .column-full{
+	float: left;
+	position: relative;
+	padding: 0.65rem;
+	width:100%;
+	-webkit-box-sizing: border-box;
+        -moz-box-sizing: border-box;
+        box-sizing: border-box
+}
+.clearfix:after {
+	content: "";
+	display: table;
+	clear: both;
+}
+/**---------------- Media query ----------------**/
+@media only screen and (min-width: 48em) { 
+	.column-half{
+		width: 50%;
+	}
+}
+
+/*Placeholders en diferentes navegadores*/
+::-webkit-input-placeholder { /* Chrome */
+  color: #5e5e5e;
+	opacity: 0.5;
+}
+:-ms-input-placeholder { /* IE 10+ */
+  color: #5e5e5e;
+	opacity: 0.5;
+}
+::-moz-placeholder { /* Firefox 19+ */
+  color: #5e5e5e;
+  opacity: 0.5;
+}
+:-moz-placeholder { /* Firefox 4 - 18 */
+  color: #5e5e5e;
+  opacity: 0.5;
+}
+
+/*Texto de la familia*/
+#familia {
+	color: #757F62;
+	text-align: center;
+	font-family: 'Cormorant Garamond', Georgia, serif;
+	font-size: 24px;
+	font-weight: 800;
+	text-transform: uppercase;
+}
+
+/*Texto Hemos asignado*/
+#asignado {
+	color: #5E6927;
+	text-align: center;
+	font-family: 'Quentin', sans-serif;
+	font-size: 34px;
+	font-weight: 500;
+	line-height: 40px;
+}
+
+@media only screen and (min-width: 48em) {
+  #asignado {
+	color: #5E6927;
+	text-align: center;
+	font-family: 'Quentin', sans-serif;
+	font-size: 34px;
+	font-weight: 500;
+	line-height: 40px;
+  }
+}
+
+/*Texto número de pases*/
+#pases {
+	color: #54595F;
+	text-align: center;
+	font-family: 'Cormorant infant', Georgia, serif;
+	font-size: 22px;
+	font-weight: 500;
+}
+
+
+.formulario{
+	color: #54595F;
+	font-family: 'Amiri', Georgia, serif;
+	font-size: 22px;
+	font-weight: 100;
+}
+
+label.wpforms-field-label{
+font-family: 'Amiri', Georgia, serif !important;
+	font-weight: 400 !important;
+}
+
+button.wpforms-submit{
+	background-color: #192163 !important;
+	font-family: 'Amiri', Georgia, serif !important;
+	font-weight: 500 !important;
+}*/
+
+
+.plyr_control, .plyrcontrolsitem.plyrtime--current.plyr_time {
+	display: none !important; 
+}
+
+.fondo {
+	position: fixed;
+	top: 0;
+	left: 0;
+	height: 100%;
+	z-index: 1;
+}
+
+
+.rosita a {
+color: #7A7A7A !important;
+}
+
+.rosita p {
+color: #7A7A7A !important;
+}
+/*
+* {
+  outline: 1px solid rgba(255,0,0,0.3);
+}
+  */		
